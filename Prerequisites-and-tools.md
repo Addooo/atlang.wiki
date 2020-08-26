@@ -1,8 +1,5 @@
-## Prerequisites and constraints
+## Prerequisites and tools
 In order to execute this tool you need:
-* ANTLRruntime
-* Java
+* [ANTLR v3.4](https://www.antlr3.org/download/antlr-3.4-complete.jar)
+* [Eclipse](https://www.eclipse.org/)
 
-## Tools and IDE used
-* ANTLR
-* Eclipse
