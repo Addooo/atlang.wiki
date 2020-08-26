@@ -8,3 +8,13 @@ So for another course named formal language and compilers we had to make a proje
 In the next section we will give you further explanation, in particulare about how we define the language and how it works, with attention to rule definition, tapes, and how all things put together take us to a computation. And we will also give a look on how we managed semantic error and how we effectively build a python executable
 
 ## Index
+* [atlang](https://github.com/Addooo/atlang/wiki/Home)
+* [Prerequisites and tools](https://github.com/Addooo/atlang/wiki/Prerequisites-and-tools)
+* [Language definition](https://github.com/Addooo/atlang/wiki/Language-definition)
+  * [rules](https://github.com/Addooo/atlang/wiki/Language-definition#rules)
+* [Language definition 2](https://github.com/Addooo/atlang/wiki/Language-definitio-n2)
+  * [tape](https://github.com/Addooo/atlang/wiki/Language-definition-2#tape)
+  * [compute](https://github.com/Addooo/atlang/wiki/Language-definition-2#compute)
+* [Semantic errors](https://github.com/Addooo/atlang/wiki/Semantic-errors)
+* [Translation in python](https://github.com/Addooo/atlang/wiki/Translation-in-Python)
+* [Example](https://github.com/Addooo/atlang/wiki/Example)
