@@ -7,10 +7,10 @@ To have a basic idea of how we define the language, here below we show the basic
 	  compute
   	 end`
 
-In particular we use the begin and end keywords to indicate where the definition start and end.
+In particular we use the `begin` and `end` keywords to indicate where the definition start and end.
 
 ## rules
-With a rules you can define a rule for a turing machine and have the following syntax:
+To define a rule for a turing machine you have to use the following syntax:
 
 
 	`current_state, sym-read, movement, new_state, sym-write [, sF]`
@@ -24,6 +24,6 @@ where:
 * Optionally you can add sF to indicate that the new_state is a final_state 
 
 Using this you are able to define the turing machine, but you have also to pay attention to three things otherwise you'll get errors.
-First of all you must define a rule with s0 as current_state in order to give to the parser the fact that an initial state exist (otherwise is not a turing machine from the definition).
-Second you have also to put at least one time the sF at the end of a rule to give a final state (you can have more final state and also the initial state can be final state)
+First of all you must define a rule with s0 as current_state in order to give to the parser the fact that an initial state exist (otherwise is not a turing machine following the definition).
+Second you have also to put at least one time the sF at the end of a rule to assign a final state (you can have more final state and also the initial state can be final state)
 Third you do not have to declare two rules with same current state and symbol read, otherwise this will be interpreted as an attempt to define a non deterministic turing machine, and since is not in the aim of this tool this kind of turing machine this will return  error.
