@@ -12,7 +12,7 @@ In the next section we will give you further explanation, in particulare about h
 * [Prerequisites and tools](https://github.com/Addooo/atlang/wiki/Prerequisites-and-tools)
 * [Language definition](https://github.com/Addooo/atlang/wiki/Language-definition)
   * [rules](https://github.com/Addooo/atlang/wiki/Language-definition#rules)
-* [Language definition 2](https://github.com/Addooo/atlang/wiki/Language-definitio-n2)
+* [Language definition 2](https://github.com/Addooo/atlang/wiki/Language-definition-2)
   * [tape](https://github.com/Addooo/atlang/wiki/Language-definition-2#tape)
   * [compute](https://github.com/Addooo/atlang/wiki/Language-definition-2#compute)
 * [Semantic errors](https://github.com/Addooo/atlang/wiki/Semantic-errors)
