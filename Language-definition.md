@@ -24,6 +24,6 @@ where:
 * Optionally you can add sF to indicate that the new_state is a final_state 
 
 Using this you are able to define the turing machine, but you have also to pay attention to three things otherwise you'll get errors.
-First of all you must define a rule with s0 as current_state in order to give to the parser the fact that an initial state exist (otherwise is not a turing machine following the definition).
+First of all you must define a rule with s0 as current_state in order to give to the parser the fact that an initial state exist (otherwise is not a turing machine according to the definition).
 Second you have also to put at least one time the sF at the end of a rule to assign a final state (you can have more final state and also the initial state can be final state).
 Third you do not have to declare two rules with same current state and symbol read, otherwise this will be interpreted as an attempt to define a non deterministic turing machine, and since is not in the aim of this tool this kind of turing machine this will return  error.
