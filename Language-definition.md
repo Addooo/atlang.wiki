@@ -1,5 +1,5 @@
 ## Language Definition
-To have a basic idea of how we define the language, here below we show the basic structure of the language
+To have a basic idea of how we defined the language, here below we show the basic structure of the language
 
 	`begin
 	  rules
