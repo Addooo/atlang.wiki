@@ -1,9 +1,9 @@
 # atlang wiki
 
 atlang is a tool that allows to translate a turing machine in python code in order to "execute" it. 
-The idea comes from the university course of theoretical computer science in which we had to define turing machine to do something but we always had to debug manually on paper.
+The idea comes from the university course of theoretical computer science in which we had to define turing machine to do something but we always had to debug it manually on paper.
 
-So for another course named formal language and compilers we had to make a project, and we decide to unite this two things and we come out with this tool. In particular we define a language that allows to define turing machines(the deterministic ones) with tapes on which test the turing machine. After that with [antlr](https://www.antlr.org/) we are able to generate python code that execute our turing machine and return the tape after the computation and say if the output configuration was accepted or rejected.
+And since for another course named formal language and compilers we had to make a project,  we decided to unite this two things and we came out with this tool. In particular we define a language that allows to define turing machines(the deterministic ones) with tapes on which test the turing machine. After that with [antlr](https://www.antlr.org/) we are able to generate python code that execute our turing machine and return the tape after the computation and say if the output configuration was accepted or rejected.
 
 In the next section we will give you further explanations, in particular about how we define the language and how it works, with attention to rule definition, tapes, and how all things put together take us to a computation. And we will also give a look on how we managed semantic error and how we effectively build a python executable.
 
