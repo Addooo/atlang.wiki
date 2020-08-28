@@ -18,8 +18,8 @@ To define a rule for a turing machine you have to use the following syntax:
 
 where:
 
-* For the states you can use the value s[1..n] .
-* For the symbols you can use number between 0 and 9 and the symbol '!' to indicate the empty space.
+* For the states(current_state, new_state) you can use the value s[1..n] .
+* For the symbols(sym-read, sym-write) you can use number between 0 and 9 and the symbol '!' to indicate the empty space.
 * For the movement you can use >,<, = for right, left, and stay.
 * Optionally you can add sF to indicate that the new_state is a final_state 
 
